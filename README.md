@@ -1,4 +1,4 @@
-# 🎨 ISE PowerShell Profile (Pretty ISE PowerShell)
+# 🎨 ISE PowerShell Profile Private (Pretty ISE PowerShell Private Version)
 
 A stylish and functional ISE PowerShell profile that looks and feels almost as good as a Linux terminal.
 
@@ -6,8 +6,8 @@ A stylish and functional ISE PowerShell profile that looks and feels almost as g
 
 Execute the following command in an elevated PowerShell window to install the PowerShell profile:
 
-```
-irm "https://github.com/rookie-eyes/ise-powershell-profile/raw/main/setup.ps1" | iex
+```powershell
+irm "https://github.com/rookie-eyes/ISE-Powershell-Profile-Private/raw/main/setup.ps1" | iex
 ```
 
 ## 🛠️ Fix the Missing Font
@@ -18,6 +18,3 @@ After running the script, you'll find a downloaded `cove.zip` file in the folder
 2. Locate and install the nerd fonts.
 
 Now, enjoy your enhanced and stylish PowerShell experience! 🚀
-
-Test tro try and force the repo
-
